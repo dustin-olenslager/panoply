@@ -13,7 +13,11 @@ out so that we don't have to rewrite code, that we can utilize already written c
    backlot and production-toolkit. DevKit dispatch puts the matching entries in a job's brief.
 2. **Search the sibling repos.** Before writing new code, search the other 10 Ton repos (on the VPS:
    `~/src/dev-kit`, `~/src/frameforge`, `~/src/backlot`, `~/src/production-toolkit`; `git -C <repo> grep`)
-   for an existing implementation of the same behaviour, even when the catalog has no entry.
+   for an existing implementation of the same behaviour, even when the catalog has no entry. On the VPS the
+   four repos are also indexed in gbrain (`main`, refreshed within 10 minutes of a merge):
+   `docker exec ff-gbrain gbrain code-def <symbol> --all-sources` finds where a symbol is defined, and
+   `docker exec ff-gbrain gbrain search "<what it does>" --source <id>` finds behaviour by description
+   (ids `code-devkit`, `code-frameforge`, `code-backlot`, `code-ptk`).
 3. **Port or extract it.** Port the existing behaviour into this repo's layers (Clean Architecture still
    holds: the ported logic goes in the right layer, its I/O behind this repo's ports). When a third copy
    would appear, extract a shared piece instead and say so in the plan.
