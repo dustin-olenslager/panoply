@@ -1,5 +1,7 @@
 # Changelog — panoply
 
+`reuse-first.md` step 2 names the gbrain code index (2026-12-11, card `reuse-code-across-platforms` V3): on the 10 Ton VPS the four repos are gbrain code sources, so `gbrain code-def <symbol> --all-sources` and `gbrain search "<what it does>" --source code-<repo>` find existing code before anyone writes new.
+
 `design-system.md` gains "Shared design system — when the organisation has one, it wins" (2026-11-24): a
 project inside an organisation with a shared design system replaces this module with the organisation's rule,
 uses its tokens and components only, ships every theme, starts mock-ups from its design-tool library, and
